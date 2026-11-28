@@ -1,0 +1,4 @@
+upstream: https://github.com/narkoz/gitlab
+commit: bc99c0a897eaf1a95dc1e45f52a2f651cae079f4
+license: BSD-2-Clause
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
